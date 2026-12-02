@@ -15,6 +15,7 @@
 | Eli Lifland (Q3.5 update, Nov 2026)          | 2027 (Superhuman AI Researcher)                            | [AIFP blog, Nov 2026][aifp]               |
 | Brendan Halstead (Q3.5 update, Nov 2026)     | 2027 (Superhuman AI Researcher)                            | [AIFP blog, Nov 2026][aifp]               |
 | Tao Lin (Palisade Research, Nov 2026)        | 2027 (broadly superhuman AI by end of 2027)                | [Wccftech, Nov 2026][wccftech]            |
+| Shane Legg (revised, Nov 2026)               | 2027 (over 50% likely Minimal AGI before 2028)             | [India Today, Nov 2026][indiatoday]       |
 | Gary Marcus                                  | 2028                                                       |                                           |
 | DeepMind Chief AGI Scientist                 | 2028 (50% chance minimal AGI)                              | [Reddit][reddit]                          |
 | Demis Hassabis                               | 2028-2029                                                  | [Sherwood News][sherwood]                 |
@@ -23,6 +24,7 @@
 | Daniel Kokotajlo (AI Futures Project update) | Nov 2028 (median, revised earlier)                         | [ETC Journal, Oct 2026][etcjournal]       |
 | AI Futures Project (office work, Nov 2026)   | 2028 (35-65% of white-collar work automated)               | [Forbes, Nov 2026][forbes]                |
 | Kalshi Prediction Market (Nov 2026)          | 2028-2030 (46.5% by 2028, 71% by 2030)                     | [NEXTPredict, Nov 2026][nextpredict]      |
+| Kalshi Prediction Market (revised, Dec 2026) | 2028-2030 (OpenAI AGI 39% by 2028, 63% by 2030)            | [Kalshi, Dec 2026][kalshi]                |
 | Ray Kurzweil                                 | 2029                                                       |                                           |
 | Jensen Huang                                 | 2029                                                       | [AIMultiple][aimultiple]                  |
 | Ben Goertzel                                 | 2029                                                       | [AIMultiple][aimultiple]                  |
@@ -35,6 +37,8 @@
 | Sergey Brin                                  | 2030                                                       | [AIMultiple][aimultiple]                  |
 | Kalshi Prediction Market                     | 2030 (45% OpenAI AGI)                                      | [AIMultiple, Aug 2026][aimultiple]        |
 | Metaculus (Nov 2026 revision)                | 2030 (median 23 May 2030; was April 2033 in Sep)           | [Metaculus Q5121, Nov 2026][metaculus]    |
+| Metaculus (Dec 2026 revision)                | 2030 (median 31 Mar 2030; was 23 May 2030 in Nov)          | [Metaculus Q5121, Dec 2026][metaculus]    |
+| Dwarkesh Patel (essay, Nov 2026)             | 2030 (superintelligence; 25% not before 2032)              | [Dwarkesh essay, Nov 2026][dwarkesh]      |
 | Sundar Pichai                                | 2031                                                       | [AIMultiple][aimultiple]                  |
 | Brendan Halstead (AI Futures Project)        | 2031 (median)                                              | [ETC Journal, Oct 2026][etcjournal]       |
 | Eli Lifland                                  | 2032                                                       | [FutureSearch, Aug 2026][futuresearch]    |
@@ -50,11 +54,14 @@
 
 [aifp]: https://blog.aifutures.org/p/q35-timelines-update-looks-like-the
 [aimultiple]: https://aimultiple.com/artificial-general-intelligence-singularity-timing
+[dwarkesh]: https://www.dwarkesh.com/p/rsi
 [etcjournal]: https://etcjournal.com/2026/10/21/five-predictions-for-the-arrival-of-agi-2032/
 [felloai]: https://felloai.com/when-will-agi-happen/
 [forbes]: https://www.forbes.com/sites/anishasircar/2026/11/12/ai-futures-project-pulls-its-intelligence-explosion-forecast-into-2027/
 [futuresearch]: https://futuresearch.ai/blog/ai-2027-6-months-later/
 [ibmthink]: https://www.ibm.com/think/news/agi-could-arrive-within-year-researcher-says
+[indiatoday]: https://www.indiatoday.in/technology/news/story/google-deepmind-cofounder-says-he-is-over-50-percent-sure-agi-will-arrive-before-2028-3047636-2026-11-26
+[kalshi]: https://kalshi.com/markets/oaiagi/openai-achieves-agi/oaiagi
 [metaculus]: https://www.metaculus.com/questions/5121/date-of-artificial-general-intelligence/
 [mint]: https://www.livemint.com/global/why-ai-s-deepest-mind-believes-the-world-is-about-to-change-radically-11792584394493.html
 [nextpredict]: https://nextpredict.io/prediction-markets/technology/agi-timeline/
