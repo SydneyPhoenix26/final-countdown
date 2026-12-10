@@ -37,7 +37,7 @@
 | Sergey Brin                                  | 2030                                                       | [AIMultiple][aimultiple]                  |
 | Kalshi Prediction Market                     | 2030 (45% OpenAI AGI)                                      | [AIMultiple, Aug 2026][aimultiple]        |
 | Metaculus (Nov 2026 revision)                | 2030 (median 23 May 2030; was April 2033 in Sep)           | [Metaculus Q5121, Nov 2026][metaculus]    |
-| Metaculus (Dec 2026 revision)                | 2030 (median 31 Mar 2030; was 23 May 2030 in Nov)          | [Metaculus Q5121, Dec 2026][metaculus]    |
+| Metaculus (Dec 2026 revision)                | 2030 (median 3 Jul 2030; was 31 Mar 2030 on 2 Dec)         | [Metaculus Q5121, Dec 2026][metaculus]    |
 | Dwarkesh Patel (essay, Nov 2026)             | 2030 (superintelligence; 25% not before 2032)              | [Dwarkesh essay, Nov 2026][dwarkesh]      |
 | Sundar Pichai                                | 2031                                                       | [AIMultiple][aimultiple]                  |
 | Brendan Halstead (AI Futures Project)        | 2031 (median)                                              | [ETC Journal, Oct 2026][etcjournal]       |
