@@ -74,7 +74,8 @@
 [wccftech]: https://wccftech.com/anthropic-researcher-warns-ai-could-make-nearly-all-humans-permanently-unemployable-predicts-superhuman-ai-by-2027/
 
 ## Is it important ##
-There is a risk that the humans as a species disappear.
+There is a risk that the humans as a species disappear (or worse).
+[12 scenarios in Life 3.0]https://en.wikipedia.org/wiki/Life_3.0
 
 ## What can we do ##
 Understand that the future of our children is at stake.
