@@ -79,7 +79,7 @@ There is a risk that the humans as a species disappear (or worse).
 
 ## What can we do ##
 Understand that the future of our children is at stake.
-[We cannot let the Gods of Capitalism decide](https://https://donotaccept.ai/)
+[We cannot let the Gods of Capitalism decide](https://donotaccept.ai/)
 
 ## Where are the decisions being made ##
 AGI-26 Conference : San Francisco from July 27–30, 2026
